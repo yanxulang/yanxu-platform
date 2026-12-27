@@ -3078,6 +3078,11 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b9cc00251562a284751c9973bace760d86c0276c471b4be569fe6b068ee97a56"
 
 [[package]]
+name = "yanxu-native-sdk"
+version = "2.0.0-rc.1"
+source = "git+https://github.com/yanxulang/yanxu?rev=6e6e6ffed828b641f7d9c9b8804315734c6661e0#6e6e6ffed828b641f7d9c9b8804315734c6661e0"
+
+[[package]]
 name = "yanxu-platform-native"
 version = "1.0.0"
 dependencies = [
@@ -3091,6 +3096,7 @@ dependencies = [
  "tiny-skia",
  "unicode-segmentation",
  "winit",
+ "yanxu-native-sdk",
 ]
 
 [[package]]

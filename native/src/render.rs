@@ -111,7 +111,9 @@ impl RenderedFrame {
     pub fn xrgb(&self) -> Vec<u32> {
         self.pixmap
             .data()
-            .chunks_exact(4)
+            .as_chunks::<4>()
+            .0
+            .iter()
             .map(|rgba| (u32::from(rgba[0]) << 16) | (u32::from(rgba[1]) << 8) | u32::from(rgba[2]))
             .collect()
     }
@@ -787,7 +789,7 @@ fn draw_image(
         return Err(RenderError::Image);
     }
     let mut premultiplied = image.rgba.clone();
-    for pixel in premultiplied.chunks_exact_mut(4) {
+    for pixel in premultiplied.as_chunks_mut::<4>().0 {
         let alpha = u16::from(pixel[3]);
         pixel[0] = ((u16::from(pixel[0]) * alpha + 127) / 255) as u8;
         pixel[1] = ((u16::from(pixel[1]) * alpha + 127) / 255) as u8;
@@ -1034,7 +1036,14 @@ mod tests {
         let rendered = RenderEngine::new()
             .render(&bytes, 48, 40, 1.0, |_| None)
             .unwrap();
-        assert!(rendered.rgba().chunks_exact(4).any(|pixel| pixel[2] > 100));
+        assert!(
+            rendered
+                .rgba()
+                .as_chunks::<4>()
+                .0
+                .iter()
+                .any(|pixel| pixel[2] > 100)
+        );
         assert_eq!(rendered.xrgb().len(), 48 * 40);
     }
 
@@ -1084,7 +1093,9 @@ mod tests {
         assert!(
             rendered
                 .rgba()
-                .chunks_exact(4)
+                .as_chunks::<4>()
+                .0
+                .iter()
                 .any(|pixel| pixel[0] > 0 || pixel[1] > 0 || pixel[2] > 0)
         );
     }

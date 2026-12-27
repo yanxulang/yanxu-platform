@@ -3,7 +3,6 @@
 use crate::abi::*;
 use crate::data::Data;
 use std::collections::BTreeMap;
-use std::ptr;
 
 const MAX_ARGUMENTS: usize = 65_536;
 const MAX_DEPTH: usize = 64;
@@ -69,7 +68,7 @@ unsafe fn decode_value(value: &Value, depth: usize) -> Result<Data, &'static str
             let item_count = count.checked_mul(2).ok_or("PLATFORM_VALUE_LIMIT")?;
             let values = unsafe { value_slice(value.data.items, item_count) }?;
             let mut map = BTreeMap::new();
-            for pair in values.chunks_exact(2) {
+            for pair in values.as_chunks::<2>().0 {
                 let Data::String(key) = (unsafe { decode_value(&pair[0], depth + 1) })? else {
                     return Err("PLATFORM_VALUE_TYPE");
                 };
@@ -119,149 +118,40 @@ unsafe fn value_slice<'a>(
     Ok(unsafe { std::slice::from_raw_parts(pointer, length) })
 }
 
+fn data_to_sdk_value(data: Data) -> yanxu_native_sdk::SdkValue {
+    use yanxu_native_sdk::SdkValue;
+
+    match data {
+        Data::Nil => SdkValue::Null,
+        Data::Bool(value) => SdkValue::Bool(value),
+        Data::Integer(value) => SdkValue::Integer(value),
+        Data::Number(value) => SdkValue::Number(value),
+        Data::String(value) => SdkValue::String(value),
+        Data::Bytes(value) => SdkValue::Bytes(value),
+        Data::Array(values) => SdkValue::Array(values.into_iter().map(data_to_sdk_value).collect()),
+        Data::Map(values) => SdkValue::Map(
+            values
+                .into_iter()
+                .map(|(key, value)| (SdkValue::String(key), data_to_sdk_value(value)))
+                .collect(),
+        ),
+        Data::Resource(handle) => SdkValue::ResourceHandle(handle),
+        Data::Callback(handle) => SdkValue::Callback(handle),
+    }
+}
+
 #[must_use]
 pub fn encode_data(data: Data) -> Value {
-    match data {
-        Data::Nil => Value::default(),
-        Data::Bool(value) => Value {
-            kind: BOOL,
-            flags: if value { FLAG_TRUE } else { 0 },
-            ..Value::default()
-        },
-        Data::Integer(value) => Value {
-            kind: INTEGER,
-            data: ValueData { integer: value },
-            ..Value::default()
-        },
-        Data::Number(value) => Value {
-            kind: NUMBER,
-            data: ValueData { number: value },
-            ..Value::default()
-        },
-        Data::String(value) => encode_bytes(STRING, value.into_bytes()),
-        Data::Bytes(value) => encode_bytes(BYTES, value),
-        Data::Array(values) => {
-            encode_children(ARRAY, values.into_iter().map(encode_data).collect(), false)
-        }
-        Data::Map(values) => {
-            let length = values.len();
-            let mut children = Vec::with_capacity(length.saturating_mul(2));
-            for (key, value) in values {
-                children.push(encode_data(Data::String(key)));
-                children.push(encode_data(value));
-            }
-            encode_children(MAP, children, true)
-        }
-        Data::Resource(handle) => Value {
-            kind: RESOURCE,
-            flags: FLAG_RESOURCE_HANDLE,
-            data: ValueData { handle },
-            ..Value::default()
-        },
-        Data::Callback(handle) => Value {
-            kind: CALLBACK,
-            data: ValueData { handle },
-            ..Value::default()
-        },
-    }
-}
-
-fn encode_bytes(kind: u32, bytes: Vec<u8>) -> Value {
-    if bytes.is_empty() {
-        return Value {
-            kind,
-            ..Value::default()
-        };
-    }
-    let bytes = bytes.into_boxed_slice();
-    let length = bytes.len() as u64;
-    let pointer = Box::into_raw(bytes) as *mut u8;
-    Value {
-        kind,
-        length,
-        data: ValueData { bytes: pointer },
-        ..Value::default()
-    }
-}
-
-fn encode_children(kind: u32, children: Vec<Value>, map: bool) -> Value {
-    let logical_length = if map {
-        children.len() / 2
-    } else {
-        children.len()
-    };
-    if children.is_empty() {
-        return Value {
-            kind,
-            ..Value::default()
-        };
-    }
-    let children = children.into_boxed_slice();
-    let pointer = Box::into_raw(children) as *mut Value;
-    Value {
-        kind,
-        length: logical_length as u64,
-        data: ValueData { items: pointer },
-        ..Value::default()
-    }
+    data_to_sdk_value(data).into_raw()
 }
 
 /// 释放由本模块 `encode_data` 或资源输出创建的完整 ABI v2 值树。
-///
-/// # Safety
-///
-/// `value` 必须为空，或指向由本模块初始化且尚未由其他所有者释放的 `Value`。
-pub unsafe extern "C" fn free_value(value: *mut Value) {
-    let Some(value) = (unsafe { value.as_mut() }) else {
-        return;
-    };
-    unsafe { free_value_inner(value) };
-    *value = Value::default();
-}
-
-unsafe fn free_value_inner(value: &mut Value) {
-    match value.kind {
-        STRING | BYTES => {
-            let length = usize::try_from(value.length).unwrap_or(0);
-            let pointer = unsafe { value.data.bytes as *mut u8 };
-            if length > 0 && !pointer.is_null() {
-                drop(unsafe { Box::from_raw(ptr::slice_from_raw_parts_mut(pointer, length)) });
-            }
-        }
-        ARRAY | MAP | ERROR_VALUE => {
-            let logical = usize::try_from(value.length).unwrap_or(0);
-            let length = if value.kind == MAP {
-                logical.saturating_mul(2)
-            } else {
-                logical
-            };
-            let pointer = unsafe { value.data.items as *mut Value };
-            if length > 0 && !pointer.is_null() {
-                let mut values =
-                    unsafe { Box::from_raw(ptr::slice_from_raw_parts_mut(pointer, length)) };
-                for value in &mut values {
-                    unsafe { free_value_inner(value) };
-                }
-            }
-        }
-        RESOURCE if value.flags & FLAG_RESOURCE_HANDLE == 0 => {
-            let pointer = unsafe { value.data.resource };
-            if !pointer.is_null() {
-                let descriptor = unsafe { Box::from_raw(pointer) };
-                if !descriptor.resource.is_null()
-                    && let Some(drop_resource) = descriptor.drop_resource
-                {
-                    unsafe { drop_resource(descriptor.resource) };
-                }
-            }
-        }
-        _ => {}
-    }
-}
+pub use yanxu_native_sdk::free_raw_value as free_value;
 
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::ptr;
 
     #[test]
     fn recursive_value_round_trips_and_frees_once() {

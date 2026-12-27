@@ -26,11 +26,11 @@ use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, Mutex, OnceLock};
 use std::time::{Duration, Instant};
 
-const TYPE_APPLICATION: &[u8] = b"yanxu.platform.application";
-const TYPE_WINDOW: &[u8] = b"yanxu.platform.window";
-const TYPE_FONT: &[u8] = b"yanxu.platform.font";
-const TYPE_TIMER: &[u8] = b"yanxu.platform.timer";
-const TYPE_IMAGE: &[u8] = b"yanxu.platform.image";
+const TYPE_APPLICATION: &str = "yanxu.platform.application";
+const TYPE_WINDOW: &str = "yanxu.platform.window";
+const TYPE_FONT: &str = "yanxu.platform.font";
+const TYPE_TIMER: &str = "yanxu.platform.timer";
+const TYPE_IMAGE: &str = "yanxu.platform.image";
 pub(crate) const PLATFORM_MAJOR: i64 = 1;
 pub(crate) const PLATFORM_MINOR: i64 = 7;
 const MAX_CLIPBOARD_TEXT_BYTES: usize = 16 * 1024 * 1024;
@@ -141,20 +141,9 @@ impl Drop for PlatformResource {
     }
 }
 
-/// 释放由言台返回的原生资源包装。
-///
-/// # Safety
-///
-/// `resource` 必须为空，或来自 `Box::into_raw(Box<PlatformResource>)` 且尚未释放。
-pub unsafe extern "C" fn drop_platform_resource(resource: *mut c_void) {
-    if !resource.is_null() {
-        drop(unsafe { Box::from_raw(resource.cast::<PlatformResource>()) });
-    }
-}
-
 pub struct ResourceOutput {
     pub resource: Box<PlatformResource>,
-    pub type_name: &'static [u8],
+    pub type_name: &'static str,
     pub parent: u64,
 }
 
@@ -1641,7 +1630,7 @@ fn resource_output(
     id: u64,
     host: HostApi,
     callbacks: Vec<u64>,
-    type_name: &'static [u8],
+    type_name: &'static str,
     parent: u64,
 ) -> Output {
     Output::Resource(ResourceOutput {
