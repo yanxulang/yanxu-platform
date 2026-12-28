@@ -1,0 +1,10 @@
+# 过渡期依赖公告跟踪配置（仅限 Linux 无障碍链 accesskit_unix -> atspi -> zbus 5.19.1）：
+# - RUSTSEC-2026-0724：Cargo.lock 已升级至 zbus 5.19.1（包含修复 z-galaxy/zbus#2264），待 RustSec/advisory-db#3841 合入后立即撤除（复查期限 2027-01-31）
+# - RUSTSEC-2026-0370 / 0371 / 0372：zvariant / zbus_names / zvariant_derive 并入 zbus 6.0.0 后的未维护公告，待 odilia-app/atspi#404 与 AccessKit/accesskit#881/#927 迁至 zbus 6.x 后撤除（复查期限 2027-03-31）
+[advisories]
+ignore = [
+  "RUSTSEC-2026-0724",
+  "RUSTSEC-2026-0370",
+  "RUSTSEC-2026-0371",
+  "RUSTSEC-2026-0372",
+]

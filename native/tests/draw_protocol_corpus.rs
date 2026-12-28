@@ -23,7 +23,9 @@ fn decode_hex(input: &str) -> Vec<u8> {
     assert!(input.len().is_multiple_of(2), "十六进制语料长度必须为偶数");
     input
         .as_bytes()
-        .chunks_exact(2)
+        .as_chunks::<2>()
+        .0
+        .iter()
         .map(|pair| (nibble(pair[0]) << 4) | nibble(pair[1]))
         .collect()
 }
