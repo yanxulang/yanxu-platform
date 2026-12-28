@@ -244,7 +244,7 @@ jobs:
             performance/yanxu-platform-performance-budget.json
           tar --sort=name --mtime='UTC 1970-01-01' --owner=0 --group=0 --numeric-owner \
             -czf yanxu-platform-1.0.0-six-targets.tar.gz \
-            .gitattributes .github .gitignore src native vendor api docs examples tests dist scripts \
+            .cargo .gitattributes .github .gitignore src native vendor api docs examples tests dist scripts \
             Cargo.toml Cargo.lock deny.toml 言序.toml 言序.toml.in \
             README.md CHANGELOG.md SECURITY.md LICENSE-MIT LICENSE-APACHE
           sha256sum yanxu-platform-1.0.0-six-targets.tar.gz \

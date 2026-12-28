@@ -47,15 +47,29 @@ Wayland 与 X11 功能集合。上游发布兼容修复后应移除此临时补�
 `aaf5220300454ce30d07fb88d9722927521b7799`。该提交把字体发现所需的名称、语言和 OS/2
 解析最小子集纳入仍在维护的 `fontdb`，并从依赖图移除 `ttf-parser`。
 
-`deny.toml` 只允许 `https://github.com/RazrFalcon/fontdb` 这一 Git 来源，并强制所有 Git
-依赖使用完整 `rev` 规格；锁文件再固定实际提交。上游已说明将发布包含该修复的新版本，
-正式包可用后必须切回 crates.io 并删除 Git 来源许可。
+`deny.toml` 仅允许 `https://github.com/RazrFalcon/fontdb` 与官方
+`https://github.com/yanxulang/yanxu`（`yanxu-native-sdk`）两个 Git 来源，并强制所有 Git
+依赖使用完整 `rev` 规格；锁文件再固定实际提交。`fontdb` 上游正式包可用后必须切回
+crates.io 并删除对应 Git 来源许可。
 
 2026-07-21 为 1.0 再次复核：crates.io 的`newest_version`与`max_version`仍均为 0.23.0，
 尚无包含 PR #92 的正式包；带
 `--manifest-path yanxu-platform/Cargo.toml --locked -p fontdb`的`cargo tree`确认当前解析
 到上述完整提交，反向查询`ttf-parser`则确认依赖图中不存在该包。因此 1.0 继续采用 Git
 固定，不以回退到已知停止维护依赖来换取纯 registry 来源。
+
+## Linux AT-SPI（`zbus 5.19.1`）过渡期跟踪
+
+Linux 无障碍桥通过 `accesskit_winit 0.33.2` → `accesskit_unix 0.22.1` → `atspi 0.29.0`
+间接依赖 `zbus 5.x` 生态。2026-12-28 已在 `Cargo.lock` 将 `zbus` 升级至 **`5.19.1`**
+（上游已于 `z-galaxy/zbus#2264` 向后移植修复 `RUSTSEC-2026-0724` D-Bus 未知头字段断连漏洞），
+并在 `deny.toml` 与 `.cargo/audit.toml` 中登记下列带期限的过渡期跟踪项：
+
+- **`RUSTSEC-2026-0724`（复查期限 2027-01-31）**：实际代码已由 `zbus 5.19.1` 修复；待
+  `RustSec/advisory-db#3841` 将 `>=5.19.1, <6.0.0` 录入补丁范围后立即撤除。
+- **`RUSTSEC-2026-0370` / `0371` / `0372`（复查期限 2027-03-31）**：`zvariant`、`zbus_names`、
+  `zvariant_derive` 并入 `zbus 6.0.0` 后的独立包未维护公告；待上游 `odilia-app/atspi#404`
+  与 `AccessKit/accesskit#881` / `#927` 发布 `zbus 6.x` 兼容版后升级并立即清零豁免。
 
 ## 发布门禁
 
@@ -65,4 +79,4 @@ cargo audit --file yanxu-platform/Cargo.lock --deny warnings
 ```
 
 项目许可全文位于 `LICENSE-MIT` 与 `LICENSE-APACHE`。发布包必须同时携带这两份许可、
-本说明、`Cargo.lock` 与 `deny.toml`。
+本说明、`Cargo.lock`、`deny.toml` 与 `.cargo/audit.toml`。

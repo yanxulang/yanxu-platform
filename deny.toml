@@ -9,6 +9,12 @@ targets = [
 ]
 
 [advisories]
+ignore = [
+  { id = "RUSTSEC-2026-0724", reason = "已在 Cargo.lock 将 zbus 升级至 5.19.1（包含向后移植修复 z-galaxy/zbus#2264）；待 RustSec/advisory-db#3841 合入后立即撤除，复查期限 2027-01-31" },
+  { id = "RUSTSEC-2026-0370", reason = "上游 accesskit_unix 0.22.1 / atspi 0.29.0 仍在 zbus 5.x 线导致间接依赖 zvariant 5.15.1；跟踪 odilia-app/atspi#404 与 AccessKit/accesskit#881/#927 迁至 zbus 6.x 后撤除，复查期限 2027-03-31" },
+  { id = "RUSTSEC-2026-0371", reason = "上游 accesskit_unix 0.22.1 / atspi 0.29.0 仍在 zbus 5.x 线导致间接依赖 zbus_names 4.3.4；跟踪 odilia-app/atspi#404 与 AccessKit/accesskit#881/#927 迁至 zbus 6.x 后撤除，复查期限 2027-03-31" },
+  { id = "RUSTSEC-2026-0372", reason = "上游 accesskit_unix 0.22.1 / atspi 0.29.0 仍在 zbus 5.x 线导致间接依赖 zvariant_derive 5.15.1；跟踪 odilia-app/atspi#404 与 AccessKit/accesskit#881/#927 迁至 zbus 6.x 后撤除，复查期限 2027-03-31" },
+]
 
 [licenses]
 confidence-threshold = 0.8
