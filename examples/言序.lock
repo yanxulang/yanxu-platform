@@ -1,22 +1,22 @@
 lock_version = 2
-manifest_checksum = "0a79bbfaf3dd1c276ce71818acbd791a17fae2411c425edbc1c70387ecd7fa18"
+manifest_checksum = "2102760b86b1f82866fa9029bfa591e77da60232e4ffd36aaa50f0048fd3ac68"
 target = "x86_64-unknown-linux-gnu"
-generator = "2.0.0-rc.1"
+generator = "2.0.0"
 
 [root_dependencies]
-"言台" = "yanxu-platform@1.0.0#a5b4b144f221-94d4715214497d28"
+"言台" = "yanxu-platform@2.0.0#a5b4b144f221-66d907116a346661"
 
 [root_dev_dependencies]
 
 [[package]]
-id = "yanxu-platform@1.0.0#a5b4b144f221-94d4715214497d28"
+id = "yanxu-platform@2.0.0#a5b4b144f221-66d907116a346661"
 name = "yanxu-platform"
-version = "1.0.0"
+version = "2.0.0"
 source = "path:.."
-checksum = "94d4715214497d28c78e023fed29685781c580795c8d684d418c331fc697a021"
+checksum = "66d907116a3466616023e618efaf38f9b5543f1b9a7c44a91281833b9c90c18b"
 entry = "src/主.yx"
 target = "x86_64-unknown-linux-gnu"
-minimum_yanxu = ">=1.1.7"
+minimum_yanxu = ">=2.0.0"
 
 [package.dependencies]
 
