@@ -1,1101 +1,5011 @@
 {
+  "$schema": "https://yanxu.dev/schemas/module-api-v2.json",
   "declarations": [
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "典<文，任意>",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "协议查询"
+      ],
       "kind": "function",
       "name": "协议查询",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [],
-      "result": "典",
-      "signature": "法（）：典",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.协议查询",
+      "result": {
+        "arguments": [
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "文"
+                ]
+              },
+              "target": null
+            }
+          },
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          }
+        ],
+        "base": {
+          "source": {
+            "segments": [
+              "典"
+            ]
+          },
+          "target": null
+        },
+        "kind": "generic"
+      },
+      "signature": "法（）：典<文，任意>",
       "static": false
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "典<文，任意>",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "能力查询"
+      ],
       "kind": "function",
       "name": "能力查询",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [],
-      "result": "典",
-      "signature": "法（）：典",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.能力查询",
+      "result": {
+        "arguments": [
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "文"
+                ]
+              },
+              "target": null
+            }
+          },
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          }
+        ],
+        "base": {
+          "source": {
+            "segments": [
+              "典"
+            ]
+          },
+          "target": null
+        },
+        "kind": "generic"
+      },
+      "signature": "法（）：典<文，任意>",
       "static": false
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "数",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "单调时间"
+      ],
       "kind": "function",
       "name": "单调时间",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [],
-      "result": "数",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.单调时间",
+      "result": {
+        "kind": "named",
+        "link": {
+          "source": {
+            "segments": [
+              "数"
+            ]
+          },
+          "target": null
+        }
+      },
       "signature": "法（）：数",
       "static": false
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "字节串",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "绘制编码"
+      ],
       "kind": "function",
       "name": "绘制编码",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [
         {
+          "display_type": "列<任意>",
           "name": "命令",
-          "type": "列"
+          "type": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "列"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          }
         }
       ],
-      "result": "字节串",
-      "signature": "法（列）：字节串",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.绘制编码",
+      "result": {
+        "kind": "named",
+        "link": {
+          "source": {
+            "segments": [
+              "字节串"
+            ]
+          },
+          "target": null
+        }
+      },
+      "signature": "法（列<任意>）：字节串",
       "static": false
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "典<文，任意>",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "绘制检查"
+      ],
       "kind": "function",
       "name": "绘制检查",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [
         {
+          "display_type": "字节串",
           "name": "缓冲",
-          "type": "字节串"
+          "type": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "字节串"
+                ]
+              },
+              "target": null
+            }
+          }
         }
       ],
-      "result": "典",
-      "signature": "法（字节串）：典",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.绘制检查",
+      "result": {
+        "arguments": [
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "文"
+                ]
+              },
+              "target": null
+            }
+          },
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          }
+        ],
+        "base": {
+          "source": {
+            "segments": [
+              "典"
+            ]
+          },
+          "target": null
+        },
+        "kind": "generic"
+      },
+      "signature": "法（字节串）：典<文，任意>",
       "static": false
     },
     {
+      "declaration_kind": "class",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "应用"
+      ],
       "fields": [
         {
+          "display_type": "原生资源",
           "documentation": "",
           "name": "句柄",
           "readonly": false,
           "static": false,
-          "type": "原生资源"
+          "type": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "原生资源"
+                ]
+              },
+              "target": null
+            }
+          }
         }
       ],
       "kind": "class",
       "methods": [
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "初始化"
+          ],
           "kind": "method",
           "name": "初始化",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "文",
               "name": "名称",
-              "type": "文"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "任意",
               "name": "事件回调",
-              "type": "任意"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.初始化",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（文，任意）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "窗口",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "窗口"
+          ],
           "kind": "method",
           "name": "窗口",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "典<文，任意>",
               "name": "配置",
-              "type": "典"
+              "type": {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "文"
+                        ]
+                      },
+                      "target": null
+                    }
+                  },
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "典"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              }
             }
           ],
-          "result": "窗口",
-          "signature": "法（典）：窗口",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.窗口",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "窗口"
+                ]
+              },
+              "target": {
+                "kind": "class",
+                "module": {
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-platform@2.0.0"
+                },
+                "name": "窗口"
+              }
+            }
+          },
+          "signature": "法（典<文，任意>）：窗口",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "运行"
+          ],
           "kind": "method",
           "name": "运行",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.运行",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "退出"
+          ],
           "kind": "method",
           "name": "退出",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.退出",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "唤醒"
+          ],
           "kind": "method",
           "name": "唤醒",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.唤醒",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "理",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "冲刷事件"
+          ],
           "kind": "method",
           "name": "冲刷事件",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "理",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.冲刷事件",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "理"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：理",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "关闭"
+          ],
           "kind": "method",
           "name": "关闭",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.关闭",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "调试快照"
+          ],
           "kind": "method",
           "name": "调试快照",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "典",
-          "signature": "法（）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.调试快照",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "资源配额"
+          ],
           "kind": "method",
           "name": "资源配额",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "典",
-          "signature": "法（）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.资源配额",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "配置资源配额"
+          ],
           "kind": "method",
           "name": "配置资源配额",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "典<文，任意>",
               "name": "配置",
-              "type": "典"
+              "type": {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "文"
+                        ]
+                      },
+                      "target": null
+                    }
+                  },
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "典"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              }
             }
           ],
-          "result": "典",
-          "signature": "法（典）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.配置资源配额",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（典<文，任意>）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "计时器",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "计时器"
+          ],
           "kind": "method",
           "name": "计时器",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "数",
               "name": "毫秒",
-              "type": "数"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "数"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "理",
               "name": "重复",
-              "type": "理"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "理"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "计时器",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.计时器",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "计时器"
+                ]
+              },
+              "target": {
+                "kind": "class",
+                "module": {
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-platform@2.0.0"
+                },
+                "name": "计时器"
+              }
+            }
+          },
           "signature": "法（数，理）：计时器",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "列<文>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "字体族"
+          ],
           "kind": "method",
           "name": "字体族",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "列<文>",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.字体族",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "列"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
           "signature": "法（）：列<文>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>|空",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "匹配字体"
+          ],
           "kind": "method",
           "name": "匹配字体",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "典<文，任意>",
               "name": "配置",
-              "type": "典"
+              "type": {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "文"
+                        ]
+                      },
+                      "target": null
+                    }
+                  },
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "典"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              }
             }
           ],
-          "result": "典|空",
-          "signature": "法（典）：典|空",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.匹配字体",
+          "result": {
+            "kind": "union",
+            "variants": [
+              {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "文"
+                        ]
+                      },
+                      "target": null
+                    }
+                  },
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "典"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "空"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ]
+          },
+          "signature": "法（典<文，任意>）：典<文，任意>|空",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "字体",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "加载字体"
+          ],
           "kind": "method",
           "name": "加载字体",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "字节串",
               "name": "内容",
-              "type": "字节串"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "字节串"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "字体",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.加载字体",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "字体"
+                ]
+              },
+              "target": {
+                "kind": "class",
+                "module": {
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-platform@2.0.0"
+                },
+                "name": "字体"
+              }
+            }
+          },
           "signature": "法（字节串）：字体",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "文字整形"
+          ],
           "kind": "method",
           "name": "文字整形",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "文",
               "name": "内容",
-              "type": "文"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "典<文，任意>",
               "name": "配置",
-              "type": "典"
+              "type": {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "文"
+                        ]
+                      },
+                      "target": null
+                    }
+                  },
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "典"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              }
             }
           ],
-          "result": "典",
-          "signature": "法（文，典）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.文字整形",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（文，典<文，任意>）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "文字测量"
+          ],
           "kind": "method",
           "name": "文字测量",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "文",
               "name": "内容",
-              "type": "文"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "典<文，任意>",
               "name": "配置",
-              "type": "典"
+              "type": {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "文"
+                        ]
+                      },
+                      "target": null
+                    }
+                  },
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "典"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              }
             }
           ],
-          "result": "典",
-          "signature": "法（文，典）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.文字测量",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（文，典<文，任意>）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "数",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "文字命中"
+          ],
           "kind": "method",
           "name": "文字命中",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "文",
               "name": "内容",
-              "type": "文"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "典<文，任意>",
               "name": "配置",
-              "type": "典"
+              "type": {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "文"
+                        ]
+                      },
+                      "target": null
+                    }
+                  },
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "典"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              }
             },
             {
+              "display_type": "数",
               "name": "横坐标",
-              "type": "数"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "数"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "数",
               "name": "纵坐标",
-              "type": "数"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "数"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "数",
-          "signature": "法（文，典，数，数）：数",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.文字命中",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "数"
+                ]
+              },
+              "target": null
+            }
+          },
+          "signature": "法（文，典<文，任意>，数，数）：数",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "图片",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "加载图片"
+          ],
           "kind": "method",
           "name": "加载图片",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "字节串",
               "name": "内容",
-              "type": "字节串"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "字节串"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "图片",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.加载图片",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "图片"
+                ]
+              },
+              "target": {
+                "kind": "class",
+                "module": {
+                  "module": "src/主.yx",
+                  "namespace": "package",
+                  "package": "yanxu-platform@2.0.0"
+                },
+                "name": "图片"
+              }
+            }
+          },
           "signature": "法（字节串）：图片",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "列<典<文，任意>>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "显示器"
+          ],
           "kind": "method",
           "name": "显示器",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "列<典>",
-          "signature": "法（）：列<典>",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.显示器",
+          "result": {
+            "arguments": [
+              {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "文"
+                        ]
+                      },
+                      "target": null
+                    }
+                  },
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "典"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "列"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（）：列<典<文，任意>>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "文",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "应用",
+            "系统主题"
+          ],
           "kind": "method",
           "name": "系统主题",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "文",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用.系统主题",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "文"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：文",
           "static": false
         }
       ],
       "name": "应用",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "protocols": [],
-      "superclass": null
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.应用",
+      "superclass": null,
+      "type_id": {
+        "kind": "class",
+        "module": {
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-platform@2.0.0"
+        },
+        "name": "应用"
+      }
     },
     {
+      "declaration_kind": "class",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "窗口"
+      ],
       "fields": [
         {
+          "display_type": "原生资源",
           "documentation": "",
           "name": "句柄",
           "readonly": false,
           "static": false,
-          "type": "原生资源"
+          "type": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "原生资源"
+                ]
+              },
+              "target": null
+            }
+          }
         }
       ],
       "kind": "class",
       "methods": [
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "初始化"
+          ],
           "kind": "method",
           "name": "初始化",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "原生资源",
               "name": "应用句柄",
-              "type": "原生资源"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "原生资源"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "典<文，任意>",
               "name": "配置",
-              "type": "典"
+              "type": {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "文"
+                        ]
+                      },
+                      "target": null
+                    }
+                  },
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "典"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              }
             }
           ],
-          "result": "任意",
-          "signature": "法（原生资源，典）：任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.初始化",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
+          "signature": "法（原生资源，典<文，任意>）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "命令"
+          ],
           "kind": "method",
           "name": "命令",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "文",
               "name": "名称",
-              "type": "文"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "任意",
               "name": "值",
-              "type": "任意"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.命令",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（文，任意）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "查询"
+          ],
           "kind": "method",
           "name": "查询",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "典",
-          "signature": "法（）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.查询",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "数",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "编号"
+          ],
           "kind": "method",
           "name": "编号",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "数",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.编号",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "数"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：数",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "标题"
+          ],
           "kind": "method",
           "name": "标题",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "文",
               "name": "内容",
-              "type": "文"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.标题",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（文）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "大小"
+          ],
           "kind": "method",
           "name": "大小",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "数",
               "name": "宽",
-              "type": "数"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "数"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "数",
               "name": "高",
-              "type": "数"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "数"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.大小",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（数，数）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "最小尺寸"
+          ],
           "kind": "method",
           "name": "最小尺寸",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "数",
               "name": "宽",
-              "type": "数"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "数"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "数",
               "name": "高",
-              "type": "数"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "数"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.最小尺寸",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（数，数）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "最大尺寸"
+          ],
           "kind": "method",
           "name": "最大尺寸",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "数",
               "name": "宽",
-              "type": "数"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "数"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "数",
               "name": "高",
-              "type": "数"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "数"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.最大尺寸",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（数，数）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "位置"
+          ],
           "kind": "method",
           "name": "位置",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "数",
               "name": "横坐标",
-              "type": "数"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "数"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "数",
               "name": "纵坐标",
-              "type": "数"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "数"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.位置",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（数，数）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "显示"
+          ],
           "kind": "method",
           "name": "显示",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.显示",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "隐藏"
+          ],
           "kind": "method",
           "name": "隐藏",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.隐藏",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "最大化"
+          ],
           "kind": "method",
           "name": "最大化",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "理",
               "name": "状态",
-              "type": "理"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "理"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.最大化",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（理）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "最小化"
+          ],
           "kind": "method",
           "name": "最小化",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "理",
               "name": "状态",
-              "type": "理"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "理"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.最小化",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（理）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "全屏"
+          ],
           "kind": "method",
           "name": "全屏",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "理",
               "name": "状态",
-              "type": "理"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "理"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.全屏",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（理）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "无边框"
+          ],
           "kind": "method",
           "name": "无边框",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "理",
               "name": "状态",
-              "type": "理"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "理"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.无边框",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（理）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "透明"
+          ],
           "kind": "method",
           "name": "透明",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "理",
               "name": "状态",
-              "type": "理"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "理"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.透明",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（理）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "置顶"
+          ],
           "kind": "method",
           "name": "置顶",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "理",
               "name": "状态",
-              "type": "理"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "理"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.置顶",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（理）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "请求重绘"
+          ],
           "kind": "method",
           "name": "请求重绘",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.请求重绘",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "数",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "提交缓冲"
+          ],
           "kind": "method",
           "name": "提交缓冲",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "字节串",
               "name": "缓冲",
-              "type": "字节串"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "字节串"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "数",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.提交缓冲",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "数"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（字节串）：数",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "数",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "提交帧"
+          ],
           "kind": "method",
           "name": "提交帧",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "列<任意>",
               "name": "命令",
-              "type": "列"
+              "type": {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "列"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              }
             }
           ],
-          "result": "数",
-          "signature": "法（列）：数",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.提交帧",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "数"
+                ]
+              },
+              "target": null
+            }
+          },
+          "signature": "法（列<任意>）：数",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "提交缓冲反馈"
+          ],
           "kind": "method",
           "name": "提交缓冲反馈",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "字节串",
               "name": "缓冲",
-              "type": "字节串"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "字节串"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "典",
-          "signature": "法（字节串）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.提交缓冲反馈",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（字节串）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "提交帧反馈"
+          ],
           "kind": "method",
           "name": "提交帧反馈",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "列<任意>",
               "name": "命令",
-              "type": "列"
+              "type": {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "列"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              }
             }
           ],
-          "result": "典",
-          "signature": "法（列）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.提交帧反馈",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（列<任意>）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "更新无障碍"
+          ],
           "kind": "method",
           "name": "更新无障碍",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "典<文，任意>",
               "name": "树",
-              "type": "典"
+              "type": {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "文"
+                        ]
+                      },
+                      "target": null
+                    }
+                  },
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "典"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              }
             }
           ],
-          "result": "典",
-          "signature": "法（典）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.更新无障碍",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（典<文，任意>）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "清除无障碍"
+          ],
           "kind": "method",
           "name": "清除无障碍",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "典",
-          "signature": "法（）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.清除无障碍",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "无障碍查询"
+          ],
           "kind": "method",
           "name": "无障碍查询",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "典",
-          "signature": "法（）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.无障碍查询",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "配置输入法"
+          ],
           "kind": "method",
           "name": "配置输入法",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "理",
               "name": "启用",
-              "type": "理"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "理"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "列<任意>",
               "name": "光标区域",
-              "type": "列"
+              "type": {
+                "arguments": [
+                  {
+                    "kind": "named",
+                    "link": {
+                      "source": {
+                        "segments": [
+                          "任意"
+                        ]
+                      },
+                      "target": null
+                    }
+                  }
+                ],
+                "base": {
+                  "source": {
+                    "segments": [
+                      "列"
+                    ]
+                  },
+                  "target": null
+                },
+                "kind": "generic"
+              }
             },
             {
+              "display_type": "文",
               "name": "输入用途",
-              "type": "文"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
-          "signature": "法（理，列，文）：任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.配置输入法",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
+          "signature": "法（理，列<任意>，文）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "停止输入法"
+          ],
           "kind": "method",
           "name": "停止输入法",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.停止输入法",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "光标"
+          ],
           "kind": "method",
           "name": "光标",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "文",
               "name": "名称",
-              "type": "文"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             },
             {
+              "display_type": "理",
               "name": "显示",
-              "type": "理"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "理"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.光标",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（文，理）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "窗口",
+            "关闭"
+          ],
           "kind": "method",
           "name": "关闭",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口.关闭",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         }
       ],
       "name": "窗口",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "protocols": [],
-      "superclass": null
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.窗口",
+      "superclass": null,
+      "type_id": {
+        "kind": "class",
+        "module": {
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-platform@2.0.0"
+        },
+        "name": "窗口"
+      }
     },
     {
+      "declaration_kind": "class",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "计时器"
+      ],
       "fields": [
         {
+          "display_type": "原生资源",
           "documentation": "",
           "name": "句柄",
           "readonly": false,
           "static": false,
-          "type": "原生资源"
+          "type": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "原生资源"
+                ]
+              },
+              "target": null
+            }
+          }
         }
       ],
       "kind": "class",
       "methods": [
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "计时器",
+            "初始化"
+          ],
           "kind": "method",
           "name": "初始化",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "原生资源",
               "name": "句柄",
-              "type": "原生资源"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "原生资源"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.计时器.初始化",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（原生资源）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "计时器",
+            "查询"
+          ],
           "kind": "method",
           "name": "查询",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "典",
-          "signature": "法（）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.计时器.查询",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "数",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "计时器",
+            "编号"
+          ],
           "kind": "method",
           "name": "编号",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "数",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.计时器.编号",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "数"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：数",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "计时器",
+            "取消"
+          ],
           "kind": "method",
           "name": "取消",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.计时器.取消",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "计时器",
+            "关闭"
+          ],
           "kind": "method",
           "name": "关闭",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.计时器.关闭",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         }
       ],
       "name": "计时器",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "protocols": [],
-      "superclass": null
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.计时器",
+      "superclass": null,
+      "type_id": {
+        "kind": "class",
+        "module": {
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-platform@2.0.0"
+        },
+        "name": "计时器"
+      }
     },
     {
+      "declaration_kind": "class",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "图片"
+      ],
       "fields": [
         {
+          "display_type": "原生资源",
           "documentation": "",
           "name": "句柄",
           "readonly": false,
           "static": false,
-          "type": "原生资源"
+          "type": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "原生资源"
+                ]
+              },
+              "target": null
+            }
+          }
         }
       ],
       "kind": "class",
       "methods": [
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "图片",
+            "初始化"
+          ],
           "kind": "method",
           "name": "初始化",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "原生资源",
               "name": "句柄",
-              "type": "原生资源"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "原生资源"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.图片.初始化",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（原生资源）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "典<文，任意>",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "图片",
+            "查询"
+          ],
           "kind": "method",
           "name": "查询",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "典",
-          "signature": "法（）：典",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.图片.查询",
+          "result": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          "signature": "法（）：典<文，任意>",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "图片",
+            "关闭"
+          ],
           "kind": "method",
           "name": "关闭",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.图片.关闭",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         }
       ],
       "name": "图片",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "protocols": [],
-      "superclass": null
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.图片",
+      "superclass": null,
+      "type_id": {
+        "kind": "class",
+        "module": {
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-platform@2.0.0"
+        },
+        "name": "图片"
+      }
     },
     {
+      "declaration_kind": "class",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "字体"
+      ],
       "fields": [
         {
+          "display_type": "原生资源",
           "documentation": "",
           "name": "句柄",
           "readonly": false,
           "static": false,
-          "type": "原生资源"
+          "type": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "原生资源"
+                ]
+              },
+              "target": null
+            }
+          }
         }
       ],
       "kind": "class",
       "methods": [
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "字体",
+            "初始化"
+          ],
           "kind": "method",
           "name": "初始化",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [
             {
+              "display_type": "原生资源",
               "name": "句柄",
-              "type": "原生资源"
+              "type": {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "原生资源"
+                    ]
+                  },
+                  "target": null
+                }
+              }
             }
           ],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.字体.初始化",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（原生资源）：任意",
           "static": false
         },
         {
           "async": false,
+          "declaration_kind": "method",
+          "display_result": "任意",
           "documentation": "",
+          "exposed_path": [
+            "主",
+            "字体",
+            "关闭"
+          ],
           "kind": "method",
           "name": "关闭",
+          "original_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
+          "owner_module": {
+            "module": "src/主.yx",
+            "namespace": "package",
+            "package": "yanxu-platform@2.0.0"
+          },
           "parameters": [],
-          "result": "任意",
+          "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.字体.关闭",
+          "result": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "任意"
+                ]
+              },
+              "target": null
+            }
+          },
           "signature": "法（）：任意",
           "static": false
         }
       ],
       "name": "字体",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "protocols": [],
-      "superclass": null
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.字体",
+      "superclass": null,
+      "type_id": {
+        "kind": "class",
+        "module": {
+          "module": "src/主.yx",
+          "namespace": "package",
+          "package": "yanxu-platform@2.0.0"
+        },
+        "name": "字体"
+      }
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "文|空",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "剪贴板读取"
+      ],
       "kind": "function",
       "name": "剪贴板读取",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [],
-      "result": "文|空",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.剪贴板读取",
+      "result": {
+        "kind": "union",
+        "variants": [
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "文"
+                ]
+              },
+              "target": null
+            }
+          },
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "空"
+                ]
+              },
+              "target": null
+            }
+          }
+        ]
+      },
       "signature": "法（）：文|空",
       "static": false
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "任意",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "剪贴板写入"
+      ],
       "kind": "function",
       "name": "剪贴板写入",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [
         {
+          "display_type": "文",
           "name": "内容",
-          "type": "文"
+          "type": {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "文"
+                ]
+              },
+              "target": null
+            }
+          }
         }
       ],
-      "result": "任意",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.剪贴板写入",
+      "result": {
+        "kind": "named",
+        "link": {
+          "source": {
+            "segments": [
+              "任意"
+            ]
+          },
+          "target": null
+        }
+      },
       "signature": "法（文）：任意",
       "static": false
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "典<文，任意>|空",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "剪贴板读取图片"
+      ],
       "kind": "function",
       "name": "剪贴板读取图片",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [],
-      "result": "典|空",
-      "signature": "法（）：典|空",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.剪贴板读取图片",
+      "result": {
+        "kind": "union",
+        "variants": [
+          {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "空"
+                ]
+              },
+              "target": null
+            }
+          }
+        ]
+      },
+      "signature": "法（）：典<文，任意>|空",
       "static": false
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "任意",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "剪贴板写入图片"
+      ],
       "kind": "function",
       "name": "剪贴板写入图片",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [
         {
+          "display_type": "典<文，任意>",
           "name": "图片",
-          "type": "典"
+          "type": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          }
         }
       ],
-      "result": "任意",
-      "signature": "法（典）：任意",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.剪贴板写入图片",
+      "result": {
+        "kind": "named",
+        "link": {
+          "source": {
+            "segments": [
+              "任意"
+            ]
+          },
+          "target": null
+        }
+      },
+      "signature": "法（典<文，任意>）：任意",
       "static": false
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "文|空",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "打开文件"
+      ],
       "kind": "function",
       "name": "打开文件",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [
         {
+          "display_type": "典<文，任意>",
           "name": "配置",
-          "type": "典"
+          "type": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          }
         }
       ],
-      "result": "文|空",
-      "signature": "法（典）：文|空",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.打开文件",
+      "result": {
+        "kind": "union",
+        "variants": [
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "文"
+                ]
+              },
+              "target": null
+            }
+          },
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "空"
+                ]
+              },
+              "target": null
+            }
+          }
+        ]
+      },
+      "signature": "法（典<文，任意>）：文|空",
       "static": false
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "列<文>|空",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "打开多个文件"
+      ],
       "kind": "function",
       "name": "打开多个文件",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [
         {
+          "display_type": "典<文，任意>",
           "name": "配置",
-          "type": "典"
+          "type": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          }
         }
       ],
-      "result": "列<文>|空",
-      "signature": "法（典）：列<文>|空",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.打开多个文件",
+      "result": {
+        "kind": "union",
+        "variants": [
+          {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "列"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "空"
+                ]
+              },
+              "target": null
+            }
+          }
+        ]
+      },
+      "signature": "法（典<文，任意>）：列<文>|空",
       "static": false
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "文|空",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "保存文件"
+      ],
       "kind": "function",
       "name": "保存文件",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [
         {
+          "display_type": "典<文，任意>",
           "name": "配置",
-          "type": "典"
+          "type": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          }
         }
       ],
-      "result": "文|空",
-      "signature": "法（典）：文|空",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.保存文件",
+      "result": {
+        "kind": "union",
+        "variants": [
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "文"
+                ]
+              },
+              "target": null
+            }
+          },
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "空"
+                ]
+              },
+              "target": null
+            }
+          }
+        ]
+      },
+      "signature": "法（典<文，任意>）：文|空",
       "static": false
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "文|空",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "选择目录"
+      ],
       "kind": "function",
       "name": "选择目录",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [
         {
+          "display_type": "典<文，任意>",
           "name": "配置",
-          "type": "典"
+          "type": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          }
         }
       ],
-      "result": "文|空",
-      "signature": "法（典）：文|空",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.选择目录",
+      "result": {
+        "kind": "union",
+        "variants": [
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "文"
+                ]
+              },
+              "target": null
+            }
+          },
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "空"
+                ]
+              },
+              "target": null
+            }
+          }
+        ]
+      },
+      "signature": "法（典<文，任意>）：文|空",
       "static": false
     },
     {
       "async": false,
+      "declaration_kind": "function",
+      "display_result": "列<文>|空",
       "documentation": "",
+      "exposed_path": [
+        "主",
+        "选择多个目录"
+      ],
       "kind": "function",
       "name": "选择多个目录",
+      "original_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
+      "owner_module": {
+        "module": "src/主.yx",
+        "namespace": "package",
+        "package": "yanxu-platform@2.0.0"
+      },
       "parameters": [
         {
+          "display_type": "典<文，任意>",
           "name": "配置",
-          "type": "典"
+          "type": {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              },
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "任意"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "典"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          }
         }
       ],
-      "result": "列<文>|空",
-      "signature": "法（典）：列<文>|空",
+      "qualified_name": "包:yanxu-platform@2.0.0/src/主.yx.选择多个目录",
+      "result": {
+        "kind": "union",
+        "variants": [
+          {
+            "arguments": [
+              {
+                "kind": "named",
+                "link": {
+                  "source": {
+                    "segments": [
+                      "文"
+                    ]
+                  },
+                  "target": null
+                }
+              }
+            ],
+            "base": {
+              "source": {
+                "segments": [
+                  "列"
+                ]
+              },
+              "target": null
+            },
+            "kind": "generic"
+          },
+          {
+            "kind": "named",
+            "link": {
+              "source": {
+                "segments": [
+                  "空"
+                ]
+              },
+              "target": null
+            }
+          }
+        ]
+      },
+      "signature": "法（典<文，任意>）：列<文>|空",
       "static": false
     }
   ],
-  "format_version": 1,
+  "format_version": 2,
   "language": "yanxu",
-  "module": "主"
+  "module": "主",
+  "module_id": {
+    "module": "src/主.yx",
+    "namespace": "package",
+    "package": "yanxu-platform@2.0.0"
+  }
 }
